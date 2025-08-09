@@ -1,0 +1,23 @@
+(function() {
+  const id = 'fra-assistant-overlay-root';
+  if (document.getElementById(id)) return;
+  const root = document.createElement('div');
+  root.id = id;
+  root.style.all = 'initial';
+  root.style.position = 'fixed';
+  root.style.right = '12px';
+  root.style.bottom = '12px';
+  root.style.zIndex = '2147483647';
+  root.style.width = '360px';
+  root.style.maxHeight = '60vh';
+  root.style.overflow = 'auto';
+  root.style.boxShadow = '0 8px 24px rgba(0,0,0,0.2)';
+  root.style.borderRadius = '12px';
+  root.style.background = 'white';
+  root.style.fontFamily = 'Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif';
+  document.documentElement.appendChild(root);
+  const shadow = root.attachShadow({ mode: 'open' });
+  const container = document.createElement('div');
+  container.innerHTML = '<style>:host{all:initial}:root{all:initial}</style><div id="app" style="padding:12px;font-size:14px;">French Assistant loaded.</div>';
+  shadow.appendChild(container);
+})();

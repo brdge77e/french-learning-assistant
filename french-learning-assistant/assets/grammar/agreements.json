@@ -1,0 +1,18 @@
+{
+  "rules": [
+    {
+      "id": "adj_noun_agreement",
+      "type": "agreement",
+      "element": "adjective",
+      "with": "noun",
+      "description": "Adjectives agree in gender and number with the noun they modify."
+    },
+    {
+      "id": "pp_agreement_etre",
+      "type": "agreement",
+      "element": "participe passé",
+      "with": "subject",
+      "description": "Past participles with être agree with the subject."
+    }
+  ]
+} 

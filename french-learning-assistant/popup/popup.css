@@ -1,0 +1,55 @@
+:root {
+  --bg: #ffffff;
+  --fg: #0f172a;
+  --muted: #64748b;
+  --soft: #f1f5f9;
+  --accent: #2563eb;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  width: 360px;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+}
+.header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px;
+  border-bottom: 1px solid var(--soft);
+}
+.logo { width: 20px; height: 20px; }
+.transcript {
+  padding: 12px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--fg);
+}
+.token:hover { background: var(--soft); }
+
+.hover-card {
+  position: absolute;
+  background: #ffffff;
+  color: #0f172a;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+  padding: 8px 10px;
+  font-size: 12px;
+  max-width: 280px;
+  z-index: 2147483647;
+}
+.hidden { display: none; }
+
+.token { cursor: default; border-radius: 4px; padding: 0 2px; }
+.token:hover { background: var(--soft); }
+.pos-verb { color: #1d4ed8; }
+.pos-noun { color: #065f46; }
+.pos-adj { color: #7c3aed; }
+.pos-adv { color: #b45309; }
+.pos-pron { color: #0f766e; }
+.pos-det { color: #334155; }
+.pos-conj { color: #0369a1; }
+.pos-num { color: #b91c1c; }
+.pos-punct { color: #475569; }

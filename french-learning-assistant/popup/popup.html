@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>French Assistant</title>
+  <link rel="stylesheet" href="popup.css" />
+  <script src="../lib/whisper/ort-web/ort.min.js"></script>
+  <script>
+    if (window.ort && ort.env && ort.env.wasm) {
+      ort.env.wasm.numThreads = navigator.hardwareConcurrency || 4;
+      ort.env.wasm.simd = true;
+      ort.env.wasm.wasmPaths = chrome.runtime.getURL('lib/whisper/ort-web/');
+    }
+  </script>
+</head>
+<body>
+  <div id="app">
+    <header class="header">
+      <img src="../assets/icons/icon48.png" alt="" class="logo" />
+      <h1>French Assistant</h1>
+    </header>
+    <main>
+      <div id="transcript" class="transcript">Ready.</div>
+    </main>
+  </div>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

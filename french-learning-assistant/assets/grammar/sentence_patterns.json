@@ -1,0 +1,14 @@
+{
+  "templates": {
+    "negation": {
+      "pattern": "ne\\s+([a-zàâçéèêëîïôûùüÿñæœ'-]+)\\s+pas",
+      "examples": ["Je ne sais pas", "Il ne veut pas"],
+      "type": "negation"
+    },
+    "reflexive": {
+      "pattern": "(je|tu|il|elle|on|nous|vous|ils|elles)\\s+me|te|se\\s+",
+      "examples": ["Je me lève", "Il se lave"],
+      "type": "reflexive"
+    }
+  }
+} 

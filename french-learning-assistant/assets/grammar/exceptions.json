@@ -1,0 +1,4 @@
+{
+  "elisions": ["j'", "n'", "s'", "l'"],
+  "irregular_negations": ["plus", "jamais", "rien", "personne"]
+} 

@@ -1,0 +1,13 @@
+{
+  "name": "french-learning-assistant",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "build:dictionary": "node scripts/generate-dictionary.js",
+    "build": "npm run build:dictionary"
+  },
+  "devDependencies": {
+    "wiktionary": "^1.4.2"
+  }
+}

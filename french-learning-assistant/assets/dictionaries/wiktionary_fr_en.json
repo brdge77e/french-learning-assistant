@@ -1,0 +1,16 @@
+{
+  "bonjour": {
+    "word": "bonjour",
+    "pos": "INTJ",
+    "definitions": ["hello", "good day"],
+    "examples": ["Bonjour, ça va ?"],
+    "forms": ["bonjour"]
+  },
+  "être": {
+    "word": "être",
+    "pos": "VERB",
+    "definitions": ["to be"],
+    "examples": ["Je suis content."],
+    "forms": ["suis", "es", "est", "sommes", "êtes", "sont"]
+  }
+} 
